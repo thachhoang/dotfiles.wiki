@@ -1,0 +1,8 @@
+- [CCleaner](https://www.piriform.com/ccleaner)
+- [Microsoft Security Essentials](http://windows.microsoft.com/en-us/windows/security-essentials-download)
+- [7zFM](http://portableapps.com/apps/utilities/7-zip_portable)
+- [Audacity](http://portableapps.com/apps/music_video/audacity_portable)
+- [Process Explorer](https://technet.microsoft.com/en-us/sysinternals/bb896653.aspx)
+- [UniKey](http://unikey.org/)
+- [WinSCP](http://winscp.net/eng/download.php)
+- [WinCDEmu](http://wincdemu.sysprogs.org/portable/)
