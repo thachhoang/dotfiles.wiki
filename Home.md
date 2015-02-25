@@ -75,4 +75,4 @@ Set the private key to be editable by only you! :heart:
 
 Not that I have any.
 
-Basically, create keys with specific emails, then use SSH config file to [map them to remotes](https://gist.github.com/jexchan/2351996).
+Basically, create keys with specific emails, then use [SSH config file](http://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/) to [map them to remotes](https://gist.github.com/jexchan/2351996).
