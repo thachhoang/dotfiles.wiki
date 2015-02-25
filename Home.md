@@ -52,7 +52,7 @@ Not required, [customize to your liking](http://git-scm.com/book/en/v2/Git-Basic
     git config --global alias.amend "commit --amend"
     git config --global alias.lg "log --decorate --oneline --stat --graph"
 
-### Private key permissions
+### Private SSH key permissions
 
 Does Git complain that permissions for your private key (default at ~/.ssh/id_rsa) are too open?
 
@@ -63,3 +63,9 @@ Let Cygwin own the file, otherwise you cannot change its permissions. Note that 
 Set the private key to be editable by only you! :heart: 
 
     chmod 600 ~/.ssh/id_rsa
+
+### Multiple SSH keys for multiple accounts
+
+Not that I have any.
+
+Basically, create keys with specific emails, then use SSH config file to [map them to remotes](https://gist.github.com/jexchan/2351996).
