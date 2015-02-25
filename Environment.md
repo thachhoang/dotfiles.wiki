@@ -1,0 +1,65 @@
+## Cygwin
+
+Download and run [the installer](https://cygwin.com/install.html). If you are not an admin on your machine, you should install Cygwin [with the `--no-admin` option](https://cygwin.com/faq.html#faq.setup.noroot), and in your user directory (so other users don't see your settings and private keys).
+
+Install [apt-cyg](https://github.com/transcode-open/apt-cyg), which allows managing packages from the command line.
+
+### Disable Active Directory
+
+The latest Cygwin version reads Active Directory for user/group permissions. If Cygwin takes a long time to start up (5+ minutes), that's a possible cause. We can set Cygwin to read from files instead:
+
+Save user/group permissions to files:
+
+    mkpasswd -c > /etc/passwd
+    mkgroup -c > /etc/group
+
+Open /etc/nsswitch.conf and add:
+
+    passwd:   files
+    group:    files
+
+Restart Cygwin.
+
+## Git
+
+Now to the good part.
+
+    apt-cyg install bash-completion
+    apt-cyg install git
+    apt-cyg install git-completion
+    git config --global user.name "[First Last]"
+    git config --global user.email "[email]"
+
+[Keep your line endings sane](https://help.github.com/articles/dealing-with-line-endings/). Consider adding a .gitattributes file to your repository as well.
+
+    git config --global core.filemode false
+    git config --global core.autocrlf true
+
+### Customize the prompt
+
+You can [have the bash prompt show your Git context](http://guysherman.com/2013/11/02/my-ultimate-cygwin-setup/): what branch you are on, how many commits you are ahead/behind the remote branch, if you have changed/staged files, etc.
+
+### Aliases
+
+Not required, [customize to your liking](http://git-scm.com/book/en/v2/Git-Basics-Git-Aliases). The goal in life is less typing.
+
+    git config --global alias.b branch
+    git config --global alias.co checkout
+    git config --global alias.st status
+    git config --global alias.ci commit
+    git config --global alias.cm "commit -m"
+    git config --global alias.cam "commit -am"
+    git config --global alias.amend "commit --amend"
+    git config --global alias.lg "log --decorate --oneline --stat --graph"
+
+### Private key permissions
+
+Does Git complain that permissions for your private key (default at ~/.ssh/id_rsa) are too open?
+
+Let Cygwin own the file, otherwise you cannot change its permissions. Note that "Users" may or may not be the default group for Cygwin. You can run mkgroup -c to find out.
+
+    chgrp Users ~/.ssh/id_rsa
+
+Set the private key to be editable by only you! :heart: 
+
+    chmod 600 ~/.ssh/id_rsa
