@@ -39,6 +39,11 @@ Now to the good part.
 
 You can [have the bash prompt show your Git context](http://guysherman.com/2013/11/02/my-ultimate-cygwin-setup/): what branch you are on, how many commits you are ahead/behind the remote branch, if you have changed/staged files, etc.
 
+    # https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh
+    source ~/git-prompt.sh
+    export GIT_PS1_SHOWDIRTYSTATE=1
+    export PS1='\[\033[01;32m\]\u@\h\[\033[01;34m\] \w\[\033[01;33m\]$(__git_ps1)\[\033[01;34m\] \$\[\033[00m\] '
+
 ### Aliases
 
 Not required, [customize to your liking](http://git-scm.com/book/en/v2/Git-Basics-Git-Aliases). The goal in life is less typing.
