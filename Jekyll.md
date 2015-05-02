@@ -17,8 +17,12 @@ Now to install Jekyll. Set up a Gemfile in your project and run:
     bundle install
 
 If that fails, and it will, make sure you have all the dependencies:
-
-    apt-cyg install make
-    apt-cyg install gcc-core
-    apt-cyg install libcrypt-devel
-    apt-cyg install libffi-devel
+```
+apt-cyg install make
+apt-cyg install gcc-core
+apt-cyg install libcrypt-devel
+apt-cyg install libffi-devel
+apt-cyg install zlib-devel
+apt-cyg install libiconv-devel
+apt-cyg install patch
+```
