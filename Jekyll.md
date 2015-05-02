@@ -2,12 +2,23 @@ You want to [use Jekyll with Pages](https://help.github.com/articles/using-jekyl
 
 Install Ruby:
 
-    apt-cyg install rubygems
+    apt-cyg install ruby
 
-Installing gems are simple:
+Install bundler:
 
-    gem install bundler
+    apt-cyg install ruby-bundler # instead of 'gem install bundler'
 
-Except the gems end up in [an unusual place](https://www.cygwin.com/ml/cygwin/2014-11/msg00390.html), `~/bin`. You need to move it to `/bin` before you can use it anywhere.
+Optional: When you use `gem install`, the gems could end up in [an unusual place](https://www.cygwin.com/ml/cygwin/2014-11/msg00390.html), `~/bin`. You need to move it to `/bin` before you can use it anywhere.
 
-    install ~/bin/bundle /bin
+    install ~/bin/<gem-name> /bin
+
+Now to install Jekyll. Set up a Gemfile in your project and run:
+
+    bundle install
+
+If that fails, and it will, make sure you have all the dependencies:
+
+    apt-cyg install make
+    apt-cyg install gcc-core
+    apt-cyg install libcrypt-devel
+    apt-cyg install libffi-devel
