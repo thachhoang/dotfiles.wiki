@@ -26,3 +26,5 @@ apt-cyg install zlib-devel
 apt-cyg install libiconv-devel
 apt-cyg install patch
 ```
+
+**OK NONE OF THIS WORKS SUCH A WASTE OF TIME I WILL START MY LINUX BOX**
