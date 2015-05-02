@@ -2,7 +2,11 @@
 
 Download and run [the installer](https://cygwin.com/install.html). If you are not an admin on your machine, you should install Cygwin [with the `--no-admin` option](https://cygwin.com/faq.html#faq.setup.noroot), and in your user directory (so other users don't see your settings and private keys).
 
-Install [apt-cyg](https://github.com/transcode-open/apt-cyg), which allows managing packages from the command line.
+Install [apt-cyg](https://github.com/transcode-open/apt-cyg), which allows managing packages from the command line:
+```
+lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg
+install apt-cyg /bin
+```
 
 ### Disable Active Directory
 
