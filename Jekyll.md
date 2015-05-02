@@ -1,4 +1,4 @@
-You want to [use Jekyll with Pages](https://help.github.com/articles/using-jekyll-with-pages/). You want to test things out on Windows/Cygwin. You like a challenge.
+You want to [use Jekyll with Pages](https://help.github.com/articles/using-jekyll-with-pages/). You want to test things out on [[Windows/Cygwin|Home]]. You like a challenge.
 
 Install Ruby:
 
