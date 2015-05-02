@@ -1,3 +1,7 @@
+On Windows, [PortableJekyll](https://github.com/madhur/PortableJekyll) is the answer. There's [an unofficial Windows guide](http://jekyllrb.com/docs/windows/#installation) posted on Jekyll's main site, which I haven't tried.
+
+Below you can see how I attempted to run Jekyll on Cygwin.
+***
 You want to [use Jekyll with Pages](https://help.github.com/articles/using-jekyll-with-pages/). You want to test things out on [[Windows/Cygwin|Home]]. You like [a challenge](http://matt.scharley.me/2012/03/10/windows-cygwin-and-jekyll.html).
 
 Install Ruby:
