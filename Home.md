@@ -76,3 +76,24 @@ Set the private key to be editable by only you! :heart:
 Not that I have any.
 
 Basically, create keys with specific emails, then use [SSH config file](http://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/) to [map them to remotes](https://gist.github.com/jexchan/2351996).
+
+> This also opens up the very interesting concept of further segmenting your github keys on something like a per-project or per-organization basis:
+> ```
+> # ~/.ssh/config
+> Host github-project1
+>     User git
+>     HostName github.com
+>     IdentityFile ~/.ssh/github.project1.key</p>
+> Host github-org
+>     User git
+>     HostName github.com
+>     IdentityFile ~/.ssh/github.org.key</p>
+> Host github.com
+>     User git
+>     IdentityFile ~/.ssh/github.key
+> ```
+>
+> Which means that if I want to clone a repository using my organization credentials, I would use the following:
+> ```
+> git clone git@github-org:orgname/some_repository.git
+> ```
