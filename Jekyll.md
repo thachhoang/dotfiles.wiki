@@ -1,4 +1,10 @@
-On Windows, [PortableJekyll](https://github.com/madhur/PortableJekyll) is the answer. There's [an unofficial Windows guide](http://jekyllrb.com/docs/windows/#installation) posted on Jekyll's main site, which I haven't tried.
+## Notes
+- [How Jekyll works](http://jekyllbootstrap.com/lessons/jekyll-introduction.html): app life-cycle
+- GitHub Pages run Jekyll in safe mode (no custom plugins), which means [jekyll-compass](https://github.com/mscharley/jekyll-compass) is out. The workaround is to pre-compile your CSS and commit your static results, as seen on [hop.ie](http://hop.ie/blog/jekyll-github-pages/) ([source](https://github.com/donovanh/donovanh.github.com)).
+
+## Windows setup
+
+On Windows, your best bet is [the unofficial Windows guide](http://jekyllrb.com/docs/windows/#installation) posted on Jekyll's main site. [PortableJekyll](https://github.com/madhur/PortableJekyll) works, but updates are slower.
 
 Below you can see how I attempted to run Jekyll on Cygwin.
 ***
