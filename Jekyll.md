@@ -2,6 +2,9 @@
 - [How Jekyll works](http://jekyllbootstrap.com/lessons/jekyll-introduction.html): app life-cycle
 - GitHub Pages run Jekyll in safe mode (no plugins [except for a few](https://help.github.com/articles/using-jekyll-plugins-with-github-pages/)), which means [jekyll-compass](https://github.com/mscharley/jekyll-compass) is out ([for now](https://github.com/mscharley/jekyll-compass/issues/30)). The workaround is to pre-compile your CSS and commit your static results, as seen on [hop.ie](http://hop.ie/blog/jekyll-github-pages/) ([source](https://github.com/donovanh/donovanh.github.com)).
 
+## Reference:
+- [Liquid tags](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers)
+
 ## Windows setup
 
 On Windows, your best bet is [the unofficial Windows guide](http://jekyllrb.com/docs/windows/#installation) posted on Jekyll's main site. [PortableJekyll](https://github.com/madhur/PortableJekyll) works, but updates are slower.
