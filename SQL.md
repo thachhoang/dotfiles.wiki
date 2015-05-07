@@ -1,0 +1,1 @@
+[How to Denormalize a Normalized Table Using SQL](http://www.transio.com/content/how-denormalize-normalized-table-using-sql)
