@@ -1,3 +1,5 @@
+[Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages).
+### Useful commands
 Log with committer name and date:
 
     git log --pretty=fuller
