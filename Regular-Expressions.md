@@ -4,5 +4,5 @@
 3. BOOM.
 
 ### Links
-- http://regexpal.com/
-- http://rick.measham.id.au/paste/explain.pl
+- [regexpal](http://regexpal.com/)
+- [rick.measham.id.au/paste/explain.pl](http://rick.measham.id.au/paste/explain.pl)
