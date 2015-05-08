@@ -24,3 +24,8 @@ Same command on one line:
 ```sh
 git filter-branch --prune-empty --tree-filter 'if [[ ! -e "sub-dir" ]]; then mkdir -p "sub-dir"; git ls-tree --name-only $GIT_COMMIT | xargs -I files mv files "sub-dir"; fi'
 ```
+Pull from another local repo:
+```sh
+git remote add proj-1 ../proj-1
+git pull proj-1
+```
