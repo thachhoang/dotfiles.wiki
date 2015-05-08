@@ -1,15 +1,21 @@
-Useful commands:
+Log with committer name and date:
+    git log --pretty=fuller
+Reset timestamp on last commit, so nobody knows that you're working at 2am:
+    git amend --no-edit --date='now()'
+Reset author on everything:
+    git rebase -i --root --exec "git commit --amend --reset-author --no-edit"
+But then we lose author dates. Reset them to commit dates:
+    git filter-branch --env-filter 'GIT_COMMITTER_DATE=$GIT_AUTHOR_DATE; export GIT_COMMITTER_DATE'
+It's possible to set author name/email without affecting dates:
+    git filter-branch --env-filter 'GIT_AUTHOR_EMAIL=$GIT_COMMITTER_EMAIL; export GIT_AUTHOR_EMAIL'
+    git filter-branch --commit-filter 'export GIT_AUTHOR_EMAIL=$GIT_AUTHOR_EMAIL; git commit-tree "$@"'
+Undo the last rebase/merge:
+    git reset --hard ORIG_HEAD
+Undo a rebase/merge before that:
 ```sh
-git rebase -i --root --exec "git commit --amend --reset-author --no-edit"    
-git filter-branch --env-filter 'GIT_AUTHOR_EMAIL=$GIT_COMMITTER_EMAIL; export GIT_AUTHOR_EMAIL'
-git filter-branch --env-filter 'GIT_COMMITTER_DATE=$GIT_AUTHOR_DATE; export GIT_COMMITTER_DATE'
-git filter-branch --commit-filter 'export GIT_AUTHOR_EMAIL=$GIT_AUTHOR_EMAIL; git commit-tree "$@"'
-git log --pretty=fuller
-git reset --hard ORIG_HEAD
 git reflog
 git log head@{61}
 git reset --hard head@{61}
-git amend --no-edit --date='now()'
 ```
 Move all files of a repository into a sub-folder.
 ```sh
