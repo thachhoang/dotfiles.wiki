@@ -2,7 +2,7 @@
 - [How Jekyll works](http://jekyllbootstrap.com/lessons/jekyll-introduction.html): app life-cycle
 - GitHub Pages run Jekyll in safe mode (no plugins [except for a few](https://help.github.com/articles/using-jekyll-plugins-with-github-pages/)), which means [jekyll-compass](https://github.com/mscharley/jekyll-compass) is out ([for now](https://github.com/mscharley/jekyll-compass/issues/30)). The workaround is to pre-compile your CSS and commit your static results, as seen on [hop.ie](http://hop.ie/blog/jekyll-github-pages/) ([source](https://github.com/donovanh/donovanh.github.com)).
 
-## Reference:
+## Reference
 - [Liquid tags and filters](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers)
 - [Jekyll tags and filters](http://jekyllrb.com/docs/templates/)
 - [Jekyll variables](http://jekyllrb.com/docs/variables/)
