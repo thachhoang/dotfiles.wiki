@@ -1,3 +1,4 @@
+Useful commands:
 ```sh
 git rebase -i --root --exec "git commit --amend --reset-author --no-edit"    
 git filter-branch --env-filter 'GIT_AUTHOR_EMAIL=$GIT_COMMITTER_EMAIL; export GIT_AUTHOR_EMAIL'
@@ -8,4 +9,13 @@ git reflog
 git log head@{61}
 git reset --hard head@{61}
 git amend --no-edit --date='now()'
+```
+Move all files of a repository into a sub-folder.
+```sh
+git filter-branch --prune-empty --tree-filter '
+  # dir exists?
+  if [[ ! -e "sub-dir" ]]; then
+    mkdir -p "sub-dir"
+    git ls-tree --name-only $GIT_COMMIT | xargs -I files mv files "sub-dir"
+  fi'
 ```
