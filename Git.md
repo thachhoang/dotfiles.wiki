@@ -44,6 +44,10 @@ Same command on one line:
 ```sh
 git filter-branch --prune-empty --tree-filter 'if [[ ! -e "sub-dir" ]]; then mkdir -p "sub-dir"; git ls-tree --name-only $GIT_COMMIT | xargs -I files mv files "sub-dir"; fi'
 ```
+To rewrite the repository to look [as if foodir/ had been its project root](https://www.kernel.org/pub/software/scm/git/docs/git-filter-branch.html#_examples), and discard all other history:
+
+    git filter-branch --subdirectory-filter foodir -- --all
+
 Pull from another local repo:
 ```sh
 git remote add proj-1 ../proj-1
