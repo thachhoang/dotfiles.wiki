@@ -5,10 +5,10 @@ Log with committer name and date:
     git log --pretty=fuller
 
 Reset timestamp on last commit, so nobody knows that you're working at 2am:
-
-    git amend --no-edit --date='now()'
-    git amend --no-edit --date='-2 hour' # lol
-
+```sh
+git amend --no-edit --date='now()'
+git amend --no-edit --date='-2 hour' # lol
+```
 Reset author on everything:
 
     git rebase -i --root --exec "git commit --amend --reset-author --no-edit"
