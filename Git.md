@@ -7,6 +7,7 @@ Log with committer name and date:
 Reset timestamp on last commit, so nobody knows that you're working at 2am:
 
     git amend --no-edit --date='now()'
+    git amend --no-edit --date='-2 hour' # lol
 
 Reset author on everything:
 
