@@ -4,6 +4,18 @@ Log with committer name and date:
 
     git log --pretty=fuller
 
+Log with full diff:
+
+    git log -p
+
+Search for a string:
+
+    git log -S"secret password" -p
+
+Remove that stupid string from history:
+
+    git filter-branch -f --tree-filter "find . -name '*.md' -exec sed -i -e 's/secret password/dummy password/g' {} \;"
+
 Reset timestamp on last commit, so nobody knows that you're working at 2am:
 ```sh
 git amend --no-edit --date='now()'
@@ -18,10 +30,10 @@ But then we lose author dates. Reset them to commit dates:
     git filter-branch --env-filter 'GIT_COMMITTER_DATE=$GIT_AUTHOR_DATE; export GIT_COMMITTER_DATE'
 
 It's possible to set author name/email without affecting dates:
-
-    git filter-branch --env-filter 'GIT_AUTHOR_EMAIL=$GIT_COMMITTER_EMAIL; export GIT_AUTHOR_EMAIL'
-    git filter-branch --commit-filter 'export GIT_AUTHOR_EMAIL=$GIT_AUTHOR_EMAIL; git commit-tree "$@"'
-
+```sh
+git filter-branch --env-filter 'GIT_AUTHOR_EMAIL=$GIT_COMMITTER_EMAIL; export GIT_AUTHOR_EMAIL'
+git filter-branch --env-filter "GIT_AUTHOR_NAME='X'; GIT_AUTHOR_EMAIL='X' GIT_COMMITTER_NAME='X'; GIT_COMMITTER_EMAIL='X';" HEAD
+```
 Undo the last rebase/merge:
 
     git reset --hard ORIG_HEAD
@@ -32,6 +44,7 @@ git reflog
 git log head@{61}
 git reset --hard head@{61}
 ```
+
 Move all files of a repository into a sub-folder.
 ```sh
 git filter-branch --prune-empty --tree-filter '
