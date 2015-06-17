@@ -9,6 +9,10 @@ Log with full diff:
 
     git log -p
 
+List ignored files:
+
+    git ls-files --others -i --exclude-standard
+
 ### String replacement
 Search for a string:
 
