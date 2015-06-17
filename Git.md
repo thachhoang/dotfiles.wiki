@@ -1,4 +1,7 @@
-[Writing good commit messages](https://github.com/erlang/otp/wiki/Writing-good-commit-messages).
+Writing commit messages:
+- [Erlang](https://github.com/erlang/otp/wiki/Writing-good-commit-messages)
+- [Chris Beams](http://chris.beams.io/posts/git-commit/)
+
 ## Useful commands
 ### Log
 Log with committer name and date:
