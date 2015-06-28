@@ -2,6 +2,8 @@ Writing commit messages:
 - [Erlang](https://github.com/erlang/otp/wiki/Writing-good-commit-messages)
 - [Chris Beams](http://chris.beams.io/posts/git-commit/)
 
+[How to undo (almost) anything with Git](https://github.com/blog/2019-how-to-undo-almost-anything-with-git).
+
 ## Useful commands
 ### Log
 Log with committer name and date:
