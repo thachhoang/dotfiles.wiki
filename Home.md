@@ -62,6 +62,7 @@ Not required, [customize to your liking](http://git-scm.com/book/en/v2/Git-Basic
     git config --global alias.cam "commit -am"
     git config --global alias.amend "commit --amend"
     git config --global alias.lg "log --decorate --oneline --stat --graph"
+    git config --global alias.lg2 "log --decorate --graph --date=relative --all"
 
 ### Private SSH key permissions
 
