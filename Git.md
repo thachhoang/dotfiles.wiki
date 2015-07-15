@@ -18,6 +18,10 @@ List ignored files:
 
     git ls-files --others -i --exclude-standard
 
+Search the logs:
+
+    git log --grep=<pattern>
+
 ### String replacement
 Search for a string:
 
