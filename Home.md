@@ -82,6 +82,8 @@ Not that I have any.
 
 Basically, create keys with specific emails, then use [SSH config file](http://nerderati.com/2011/03/17/simplify-your-life-with-an-ssh-config-file/) to [map them to remotes](https://gist.github.com/jexchan/2351996).
 
+Use `ssh-copy-id` to [copy the public key to the remote server](http://linuxconfig.org/passwordless-ssh).
+
 > This also opens up the very interesting concept of further segmenting your github keys on something like a per-project or per-organization basis:
 > ```
 > # ~/.ssh/config
