@@ -5,6 +5,13 @@
 sudo shutdown -h now
 ```
 
+### Getting started
+
+```bash
+sudo apt-get install xrdp # remote desktop
+sudo apt-get install vim
+```
+
 ### Known IP address
 
 Set up a [static reservation in the router](http://www.dslreports.com/faq/16728):
