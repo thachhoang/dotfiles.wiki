@@ -1,3 +1,10 @@
+### Commands
+
+```bash
+# Kill it
+sudo shutdown -h now
+```
+
 ### Known IP address
 
 Set up a [static reservation in the router](http://www.dslreports.com/faq/16728):
