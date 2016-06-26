@@ -22,6 +22,11 @@ Search the logs:
 
     git log --grep=<pattern>
 
+### Tag
+Delete remote tags:
+
+    git push --delete origin tagname
+
 ### String replacement
 Search for a string:
 
