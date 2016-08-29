@@ -5,4 +5,3 @@
 
 ### Links
 - [regexpal](http://regexpal.com/)
-- [rick.measham.id.au/paste/explain.pl](http://rick.measham.id.au/paste/explain.pl)
