@@ -13,7 +13,7 @@ On Windows, your best bet is [the unofficial Windows guide](http://jekyllrb.com/
 
 Below you can see how I attempted to run Jekyll on Cygwin.
 ***
-You want to [use Jekyll with Pages](https://help.github.com/articles/using-jekyll-with-pages/). You want to test things out on [[Windows/Cygwin|Home]]. You like [a challenge](http://matt.scharley.me/2012/03/10/windows-cygwin-and-jekyll.html).
+You want to [use Jekyll with Pages](https://help.github.com/articles/using-jekyll-with-pages/). You want to test things out on [[Windows/Cygwin|Cygwin]]. You like [a challenge](http://matt.scharley.me/2012/03/10/windows-cygwin-and-jekyll.html).
 
 Install Ruby:
 
