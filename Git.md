@@ -27,6 +27,13 @@ Delete remote tags:
 
     git push --delete origin tagname
 
+### Locate commit
+
+    git tag --contains <commit>
+    git branch --contains <commmit> # local
+    git branch -r --contains <commmit> # remote
+    git branch -a --contains <commmit> # both
+
 ### String replacement
 Search for a string:
 
