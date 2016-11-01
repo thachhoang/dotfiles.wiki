@@ -1,3 +1,8 @@
+## Multi-threading
+
+- [Multithreaded code and concurrency](https://github.com/junit-team/junit4/wiki/multithreaded-code-and-concurrency)
+- [How to find a concurrency bug with java?](http://www.planetgeek.ch/2009/08/25/how-to-find-a-concurrency-bug-with-java/)
+
 ## Callables that rename threads
 
 You want to submit a Callable to a thread pool executor. When the Callable is executed, you want to append a unique ID to the thread name.
