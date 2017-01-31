@@ -1,5 +1,6 @@
 ## Multi-threading
 
+- [Never use java.util.Timer in Java EE](http://stackoverflow.com/a/7499769)
 - [Multithreaded code and concurrency](https://github.com/junit-team/junit4/wiki/multithreaded-code-and-concurrency)
 - [How to find a concurrency bug with java?](http://www.planetgeek.ch/2009/08/25/how-to-find-a-concurrency-bug-with-java/)
 
