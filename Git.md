@@ -34,6 +34,10 @@ Delete remote tags:
     git branch -r --contains <commmit> # remote
     git branch -a --contains <commmit> # both
 
+Find the commit [that deletes a file](https://stackoverflow.com/q/953481):
+
+    git rev-list -n 1 HEAD -- <full file path>
+
 ### String replacement
 Search for a string:
 
