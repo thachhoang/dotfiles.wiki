@@ -27,6 +27,19 @@ Delete remote tags:
 
     git push --delete origin tagname
 
+### Fix broken ref
+
+```
+warning: ignoring broken ref refs/remotes/origin/HEAD
+```
+
+This could happen when you delete a default branch:
+
+    git symbolic-ref refs/remotes/origin/HEAD refs/remotes/origin/master
+    # Optional cleanup
+    git fetch -p
+    git gc
+
 ### Locate commit
 
     git tag --contains <commit>
